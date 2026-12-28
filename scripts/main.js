@@ -21,19 +21,29 @@
     }
   });
 
-  // As folhas reais permanecem em elementos img. Falhas usam o mesmo SVG local.
-  const abas = [...document.querySelectorAll(&#x27;[role="tab"]&#x27;)];
-  const folhas = abas.map(a => document.getElementById(a.getAttribute("aria-controls")));
-  const legenda = document.querySelector("#legenda");
+  // Se a prancha faltar ou for uma imagem de 1 pixel, os cartões ficam só com o texto.
+  const cena = document.querySelector(".art img");
+  function verificarCenas() {
+    if (cena.naturalWidth <= 1 || cena.naturalHeight <= 1) {
+      document.querySelectorAll(".art").forEach(area => { area.hidden = true; });
+    }
+  }
+  if (cena.complete) verificarCenas();
+  else {
+    cena.addEventListener("load", verificarCenas);
+    cena.addEventListener("error", verificarCenas);
+  }
+
+  const abas = [...document.querySelectorAll('.guide [role="tab"]')];
+  const paineis = abas.map(aba => document.getElementById(aba.getAttribute("aria-controls")));
   let atual = abas.findIndex(a => a.getAttribute("aria-selected") === "true");
   function exibir(indice, focar = false) {
     atual = (indice + abas.length) % abas.length;
     abas.forEach((aba, i) => {
       aba.setAttribute("aria-selected", i === atual);
       aba.tabIndex = i === atual ? 0 : -1;
-      folhas[i].hidden = i !== atual;
+      paineis[i].hidden = i !== atual;
     });
-    legenda.textContent = folhas[atual].dataset.text;
     if (focar) abas[atual].focus();
   }
 
@@ -46,43 +56,7 @@
       exibir(destino[e.key], true);
     });
   });
-  document.querySelector(".prev").addEventListener("click", () => exibir(atual - 1));
-  document.querySelector(".next").addEventListener("click", () => exibir(atual + 1));
 
-  const modal = document.querySelector("#amostra");
-  const visor = modal.querySelector(".viewport");
-  const imagem = visor.querySelector("img");
-  const zoom = document.querySelector("#zoom");
-  function ampliar(ativo) {
-    visor.classList.toggle("zoomed", ativo);
-    zoom.setAttribute("aria-pressed", ativo);
-    zoom.textContent = ativo ? "Reduzir" : "Ampliar mais";
-    visor.scrollTo(0, 0);
-  }
-  zoom.addEventListener("click", () => ampliar(!visor.classList.contains("zoomed")));
-  function fallback(img) {
-    function substituir() {
-      if (img.dataset.erro) return;
-      img.dataset.erro = "1";
-      img.alt = "Amostra temporariamente indisponível.";
-      img.src = "assets/previews/indisponivel.svg";
-    }
-    img.addEventListener("error", substituir);
-    if (img.hasAttribute("src") && img.complete && !img.naturalWidth) substituir();
-  }
-  fallback(imagem);
-  folhas.forEach((folha, i) => {
-    const miniatura = folha.querySelector("img");
-    fallback(miniatura);
-    folha.querySelector("button").addEventListener("click", () => {
-      modal.querySelector("strong").textContent = abas[i].textContent;
-      delete imagem.dataset.erro;
-      imagem.alt = miniatura.alt;
-      imagem.src = miniatura.src;
-      modal.showModal();
-      ampliar(false);
-    });
-  });
   document.querySelectorAll("dialog").forEach(dialog => {
     dialog.querySelector("[data-close]").addEventListener("click", () => dialog.close());
     dialog.addEventListener("click", event => {

@@ -26,7 +26,6 @@
     <symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM16 11h1"/></symbol>
     <symbol id="i-file" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5z M14 2v6h5M8 12h8M8 16h6"/></symbol>
     <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
-    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5M7 10.5h7M10.5 7v7"/></symbol>
     <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
     <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 5 3 11l6 6M3 11h12q6 0 6 5t-6 5"/></symbol>
@@ -78,10 +77,7 @@
           </ul>
         </div>
         <div class="actions">
-          <div class="cta-row">
-            <a class="btn" href="#oferta" data-buy>Quero o kit por R$ 19,90 <svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></a>
-            <a href="#por-dentro" class="peek"><svg class="icon " aria-hidden="true"><use href="#i-book"/></svg>Ver por dentro</a>
-          </div>
+          <a class="btn" href="#oferta" data-buy>Quero o kit por R$ 19,90 <svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <p class="trust"><svg class="icon " aria-hidden="true"><use href="#i-shield"/></svg>Pagamento único <span>•</span> 7 dias de garantia</p>
         </div>
         <figure class="hero-art">
@@ -89,7 +85,7 @@
             <img src="assets/kit.webp" alt="Ilustração colorida da arca de Noé na capa de um livro, com folhas e lápis de cor." width="1318" height="1193" fetchpriority="high">
             <div class="seal"><strong>63</strong> páginas</div>
           </div>
-          <figcaption>Imagem ilustrativa. <a href="#por-dentro">Veja as folhas reais</a></figcaption>
+          <figcaption>Imagem ilustrativa. O PDF vem em preto e branco.</figcaption>
         </figure>
       </div>
       <svg class="wave" viewBox="0 0 1440 52" preserveAspectRatio="none" aria-hidden="true">
@@ -101,90 +97,46 @@
       <h2 id="valores" class="decorated"><svg class="icon " aria-hidden="true"><use href="#i-rays"/></svg>Uma história, um valor, uma brincadeira<svg class="icon flip" aria-hidden="true"><use href="#i-rays"/></svg></h2>
       <div class="scene-grid">
         <article class="scene">
-          <div class="art scene-1" aria-hidden="true"></div>
+          <div class="art scene-1"><img src="assets/cenas.webp" width="1536" height="1024" alt="Noé e os animais na arca"></div>
           <h3>Noé <span>Confiança</span></h3>
           <p>Confiar em Deus antes mesmo de a chuva chegar.</p>
         </article>
         <article class="scene">
-          <div class="art scene-2" aria-hidden="true"></div>
+          <div class="art scene-2"><img src="assets/cenas.webp" width="1536" height="1024" alt="Davi com sua funda ao lado de uma ovelha"></div>
           <h3>Davi <span>Fé</span></h3>
           <p>Enfrentar um gigante com fé, mesmo sendo pequeno.</p>
         </article>
         <article class="scene">
-          <div class="art scene-3" aria-hidden="true"></div>
+          <div class="art scene-3"><img src="assets/cenas.webp" width="1536" height="1024" alt="Jonas e o grande peixe"></div>
           <h3>Jonas <span>Arrependimento</span></h3>
           <p>Reconhecer um erro e escolher um novo caminho.</p>
         </article>
         <article class="scene">
-          <div class="art scene-4" aria-hidden="true"></div>
+          <div class="art scene-4"><img src="assets/cenas.webp" width="1536" height="1024" alt="Daniel orando entre os leões"></div>
           <h3>Daniel <span>Oração</span></h3>
           <p>Falar com Deus até nos momentos de medo.</p>
         </article>
       </div>
     </section>
 
-    <section id="por-dentro" class="band gallery" aria-labelledby="galeria">
-      <div class="wrap gallery-grid">
-        <div>
-          <span class="kicker"><svg class="icon " aria-hidden="true"><use href="#i-book"/></svg>Páginas reais do PDF</span>
-          <h2 id="galeria">Por dentro do kit</h2>
-          <p>Veja como são as folhas que você vai imprimir. A capa e as atividades vêm em preto e branco.</p>
-          <div class="tabs" role="tablist" aria-label="Amostras do PDF">
-            <button id="tab-capa" role="tab" aria-controls="folha-capa" aria-selected="false" tabindex="-1">Capa</button>
-            <button id="tab-leitura" role="tab" aria-controls="folha-leitura" aria-selected="true" tabindex="0">Leitura</button>
-            <button id="tab-colorir" role="tab" aria-controls="folha-colorir" aria-selected="false" tabindex="-1">Colorir</button>
-            <button id="tab-brincar" role="tab" aria-controls="folha-brincar" aria-selected="false" tabindex="-1">Brincar</button>
-            <button id="tab-cartao" role="tab" aria-controls="folha-cartao" aria-selected="false" tabindex="-1">Cartão</button>
-            <button id="tab-certificado" role="tab" aria-controls="folha-certificado" aria-selected="false" tabindex="-1">Certificado</button>
-          </div>
-          <p class="explanation" aria-live="polite" id="legenda">Leia a história de Noé, conversem sobre as três perguntas e façam juntos a oração.</p>
+    <section id="por-dentro" class="band guide" aria-labelledby="guia">
+      <div class="wrap">
+        <h2 id="guia">Por dentro do kit</h2>
+        <p>A capa e as atividades vêm em preto e branco.</p>
+        <div class="tabs" role="tablist" aria-label="Partes do kit">
+          <button id="tab-capa" role="tab" aria-controls="folha-capa" aria-selected="false" tabindex="-1">Capa</button>
+          <button id="tab-leitura" role="tab" aria-controls="folha-leitura" aria-selected="true" tabindex="0">Leitura</button>
+          <button id="tab-colorir" role="tab" aria-controls="folha-colorir" aria-selected="false" tabindex="-1">Colorir</button>
+          <button id="tab-brincar" role="tab" aria-controls="folha-brincar" aria-selected="false" tabindex="-1">Brincar</button>
+          <button id="tab-cartao" role="tab" aria-controls="folha-cartao" aria-selected="false" tabindex="-1">Cartão</button>
+          <button id="tab-certificado" role="tab" aria-controls="folha-certificado" aria-selected="false" tabindex="-1">Certificado</button>
         </div>
-        <div class="stage">
-          <div class="sheet" id="folha-capa" role="tabpanel" aria-labelledby="tab-capa" data-text="A primeira folha tem espaço para o nome da criança e uma arca para colorir." hidden>
-            <button class="paper" aria-label="Ampliar capa, página 1" aria-haspopup="dialog">
-              <img src="assets/previews/capa.png" loading="lazy" width="1075" height="1520" alt="Capa de Sementinhas da Fé com arco-íris, arca e linha para o nome.">
-              <span><svg class="icon " aria-hidden="true"><use href="#i-zoom"/></svg>Ampliar</span>
-            </button>
-            <small>Página 1 de 63</small>
-          </div>
-          <div class="sheet" id="folha-leitura" role="tabpanel" aria-labelledby="tab-leitura" data-text="Leia a história de Noé, conversem sobre as três perguntas e façam juntos a oração.">
-            <button class="paper" aria-label="Ampliar leitura, página 9" aria-haspopup="dialog">
-              <img src="assets/previews/leitura.png" loading="lazy" width="1075" height="1520" alt="A arca de Noé, Gênesis 6 a 9. Texto, três perguntas sobre a arca e oração.">
-              <span><svg class="icon " aria-hidden="true"><use href="#i-zoom"/></svg>Ampliar</span>
-            </button>
-            <small>Página 9 de 63</small>
-          </div>
-          <div class="sheet" id="folha-colorir" role="tabpanel" aria-labelledby="tab-colorir" data-text="A girafa e o elefante já estão a bordo. Que cores a criança vai escolher para o arco-íris?" hidden>
-            <button class="paper" aria-label="Ampliar colorir, página 10" aria-haspopup="dialog">
-              <img src="assets/previews/colorir.png" loading="lazy" width="1075" height="1520" alt="Desenho da arca com girafa, elefante, pomba, peixes e arco-íris.">
-              <span><svg class="icon " aria-hidden="true"><use href="#i-zoom"/></svg>Ampliar</span>
-            </button>
-            <small>Página 10 de 63</small>
-          </div>
-          <div class="sheet" id="folha-brincar" role="tabpanel" aria-labelledby="tab-brincar" data-text="Na atividade de Noé, a criança liga cada animal ao seu par para entrar na arca." hidden>
-            <button class="paper" aria-label="Ampliar brincar, página 11" aria-haspopup="dialog">
-              <img src="assets/previews/brincar.png" loading="lazy" width="1075" height="1520" alt="Atividade de ligar pares de animais e cartão recortável no rodapé.">
-              <span><svg class="icon " aria-hidden="true"><use href="#i-zoom"/></svg>Ampliar</span>
-            </button>
-            <small>Página 11 de 63</small>
-          </div>
-          <div class="sheet" id="folha-cartao" role="tabpanel" aria-labelledby="tab-cartao" data-text="O cartão fica no fim da folha de brincar. Ajude a criança a recortar e guardar o versículo adaptado." hidden>
-            <button class="paper" aria-label="Ampliar cartão, página 11" aria-haspopup="dialog">
-              <img src="assets/previews/cartao.png" loading="lazy" width="1320" height="620" alt="Cartão com a frase “Coloquei o meu arco nas nuvens.” Adaptada de Gênesis 9:13.">
-              <span><svg class="icon " aria-hidden="true"><use href="#i-zoom"/></svg>Ampliar</span>
-            </button>
-            <small>Detalhe da página 11 de 63</small>
-          </div>
-          <div class="sheet" id="folha-certificado" role="tabpanel" aria-labelledby="tab-certificado" data-text="Depois da última história, preencham a data e assinem juntos o certificado de Pequeno leitor da Bíblia." hidden>
-            <button class="paper" aria-label="Ampliar certificado, página 63" aria-haspopup="dialog">
-              <img src="assets/previews/certificado.png" loading="lazy" width="1075" height="1520" alt="Certificado Pequeno leitor da Bíblia com espaço para o nome, a data e a assinatura.">
-              <span><svg class="icon " aria-hidden="true"><use href="#i-zoom"/></svg>Ampliar</span>
-            </button>
-            <small>Página 63 de 63</small>
-          </div>
-          <button class="round prev" aria-label="Amostra anterior"><svg class="icon flip" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-          <button class="round next" aria-label="Próxima amostra"><svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></button>
-        </div>
+        <p id="folha-capa" role="tabpanel" aria-labelledby="tab-capa" tabindex="0" hidden>A primeira folha tem espaço para o nome da criança e uma arca para colorir.</p>
+        <p id="folha-leitura" role="tabpanel" aria-labelledby="tab-leitura" tabindex="0">Leia a história de Noé, conversem sobre as três perguntas e façam juntos a oração.</p>
+        <p id="folha-colorir" role="tabpanel" aria-labelledby="tab-colorir" tabindex="0" hidden>A girafa e o elefante já estão a bordo. Que cores a criança vai escolher para o arco-íris?</p>
+        <p id="folha-brincar" role="tabpanel" aria-labelledby="tab-brincar" tabindex="0" hidden>Na atividade de Noé, a criança liga cada animal ao seu par para entrar na arca.</p>
+        <p id="folha-cartao" role="tabpanel" aria-labelledby="tab-cartao" tabindex="0" hidden>O cartão fica no fim da folha de brincar. Ajude a criança a recortar e guardar o versículo adaptado.</p>
+        <p id="folha-certificado" role="tabpanel" aria-labelledby="tab-certificado" tabindex="0" hidden>Depois da última história, preencham a data e assinem juntos o certificado de Pequeno leitor da Bíblia.</p>
       </div>
     </section>
 
@@ -260,7 +212,7 @@
         <span class="kicker"><svg class="icon " aria-hidden="true"><use href="#i-file"/></svg>63 páginas em A4</span>
         <h2 id="vem">O que vem no kit</h2>
         <p>Para o culto em família, a escolinha bíblica ou uma tarde tranquila longe das telas.</p>
-        <a class="peek" href="#por-dentro"><svg class="icon " aria-hidden="true"><use href="#i-book"/></svg>Ver as folhas do PDF</a>
+        <a class="peek" href="#por-dentro"><svg class="icon " aria-hidden="true"><use href="#i-book"/></svg>Conhecer as atividades</a>
       </div>
       <ul>
         <li><svg class="icon " aria-hidden="true"><use href="#i-book"/></svg><div><h3>20 historinhas</h3><p>Uma referência bíblica, um valor, três perguntas e uma oração em cada história.</p></div></li>
@@ -305,7 +257,7 @@
     <section class="wrap band faq" id="duvidas" aria-labelledby="perguntas">
       <h2 id="perguntas">Perguntas frequentes</h2>
       <details><summary>Para qual idade é o kit?</summary><p>Para crianças de 3 a 7 anos, com um adulto acompanhando a leitura. Faça os recortes ou ajude a criança a recortar.</p></details>
-      <details><summary>Vou receber um livro pelos Correios?</summary><p>O kit é digital. Após a confirmação do pagamento, você recebe por e-mail um link para baixar o PDF de 63 páginas. A arte colorida foi criada para a vitrine. O PDF vem em preto e branco, sem materiais físicos. <a href="#por-dentro">Veja a capa e as páginas reais.</a></p></details>
+      <details><summary>Vou receber um livro pelos Correios?</summary><p>O kit é digital. Após a confirmação do pagamento, você recebe por e-mail um link para baixar o PDF de 63 páginas. A arte colorida foi criada para a vitrine. O PDF vem em preto e branco, sem materiais físicos.</p></details>
       <details><summary>Posso usar na escolinha da igreja?</summary><p>Sim. Você pode imprimir para as crianças da sua turma. A revenda e o compartilhamento do arquivo digital não são permitidos.</p></details>
       <details><summary>Preciso de impressora colorida?</summary><p>Uma impressora em preto e branco e folhas A4 são suficientes. Você pode imprimir em casa ou na igreja, uma história por vez.</p></details>
       <details><summary>Os versículos são iguais aos da Bíblia?</summary><p>Os cartões trazem adaptações para crianças e a referência da passagem. Para ler o texto completo, consulte a sua Bíblia.</p></details>
@@ -326,14 +278,6 @@
     <a class="btn small" href="#oferta" data-buy>Quero o kit <svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></a>
   </aside>
 
-  <dialog id="amostra" aria-label="Página ampliada">
-    <div class="dialog-head">
-      <strong></strong>
-      <button class="outline" id="zoom" aria-pressed="false">Ampliar mais</button>
-      <button class="round" data-close aria-label="Fechar amostra"><svg class="icon " aria-hidden="true"><use href="#i-close"/></svg></button>
-    </div>
-    <div class="viewport" tabindex="0" role="region" aria-label="Folha do PDF"><img alt=""></div>
-  </dialog>
   <dialog id="previa" aria-labelledby="aviso-titulo">
     <h2 id="aviso-titulo">Vitrine em prévia</h2>
     <p>A compra ainda não está disponível. Para ativar os botões, configure <code>CHECKOUT_URL</code> em <code>scripts/checkout.js</code>.</p>

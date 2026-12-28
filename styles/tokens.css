@@ -1,13 +1,26 @@
+/* Fontes locais para a hospedagem e a prévia sem internet. */
+@font-face {
+  font-family: "Baloo 2";
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("../assets/fonts/baloo-2.woff2") format("woff2");
+}
+@font-face {
+  font-family: Nunito;
+  font-weight: 200 1000;
+  font-display: swap;
+  src: url("../assets/fonts/nunito.woff2") format("woff2");
+}
 :root {
   color-scheme: light;
   --paper: #fffbf1;
   --cream: #fff5da;
   --sky: #eaf6fc;
-  --mint: #eaf6e9;
-  --ink: #124e40;
+  --mint: #e2f3eb;
+  --ink: #214e43;
   --body: #344e47;
-  --green: #087751;
-  --pine: #05543a;
+  --green: #326c59;
+  --pine: #214e40;
   --orange: #da6015;
   --sun: #ffbf34;
   --line: #d9e4d7;
@@ -15,7 +28,7 @@
   --title: "Baloo 2", "Trebuchet MS", sans-serif;
   --text: Nunito, system-ui, sans-serif;
   --shadow: 0 3px 5px #6353440a, 0 12px 32px #614a1912;
-  --lift: 0 4px 0 var(--pine), 0 9px 18px #176c452b;
+  --lift: 0 4px 0 var(--pine), 0 9px 18px #28594a22;
   --width: 1160px;
   --gutter: clamp(20px, 6.2vw, 115px);
   --space: clamp(52px, 6.25vw, 92px);

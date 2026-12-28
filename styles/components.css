@@ -18,7 +18,7 @@ figcaption { font-size: .8rem; text-align: center; margin-top: 10px; color: var(
 .brand b { color: #db681c; font-weight: inherit }
 .brand span { padding-top: .12em }
 /* Ações */
-.btn,.peek,.trust,.round,.tools button,.outline {
+.btn,.peek,.trust,.tools button,.outline {
   display: inline-flex; align-items: center; justify-content: center; gap: 10px;
 }
 .btn {
@@ -29,18 +29,17 @@ figcaption { font-size: .8rem; text-align: center; margin-top: 10px; color: var(
 }
 .btn.small { min-height: 44px; padding: 11px 22px; gap: 10px; font-size: 1.07rem; box-shadow: 0 3px var(--pine), 0 6px 12px #145d3717 }
 .btn .icon { width: 1.15em; height: 1.15em; stroke-width: 2.3 }
-.btn:hover { background: #056644; transform: translateY(-2px) }
+.btn:hover { background: var(--pine); transform: translateY(-2px) }
 .btn:active { transform: translateY(2px); box-shadow: 0 1px var(--pine) }
 .peek { color: var(--ink); font-weight: 850; gap: 8px; font-size: .99rem; text-decoration-thickness: 1.4px; text-decoration-color: #698779; min-height: 44px }
 .peek:hover { color: var(--green); text-decoration-thickness: 2px }
 .trust { gap: 8px; color: #456056; font-size: .91rem; font-weight: 700; margin-top: 19px }
 .trust .icon { color: var(--green) }
-.round,.outline,.tools button {
+.outline,.tools button {
   min-height: 44px; background: white; border: 1px solid var(--line); border-radius: 32px;
   padding: 7px 16px; font-size: .95rem; font-weight: 800; color: var(--ink);
 }
-.round { box-shadow: var(--shadow); width: 45px; padding: 0 }
-.round:hover,.outline:hover,.tools button:enabled:hover { background: var(--cream); border-color: #dbc279 }
+.outline:hover,.tools button:enabled:hover { background: var(--cream); border-color: #dbc279 }
 /* Abas e filtros */
 .tabs,.filters [role="group"] { display: flex; flex-wrap: wrap; gap: 10px }
 .tabs button,.filters button {
@@ -55,23 +54,15 @@ summary::-webkit-details-marker { display: none }
 summary::after { content: "+"; color: var(--green); font: 700 1.65rem/1 var(--title); margin-left: auto }
 [open] > summary::after { content: "−" }
 summary:hover { color: var(--green) }
-/* Diálogos acessíveis, com rolagem própria para a imagem ampliada */
+/* Aviso de checkout sem configuração */
 body:has(dialog[open]) { overflow: hidden }
 dialog { border: none; border-radius: var(--radius); padding: 0; color: var(--ink); box-shadow: 0 25px 90px #12362e45; max-width: 94vw; max-height: 92dvh }
 dialog::backdrop { background: #112d29af }
 #previa { width: 460px; text-align: center; padding: 34px 24px; background: var(--paper) }
 #previa p { margin-block: 15px 26px; overflow-wrap: anywhere }
 #previa h2 { font-size: 2rem }
-#amostra { width: min(800px,94vw) }
-.dialog-head { display: flex; gap: 10px; align-items: center; padding: 10px 16px; background: var(--paper) }
-.dialog-head strong { margin-right: auto }
-.viewport { max-height: calc(92dvh - 70px); overflow: auto; overscroll-behavior: contain }
-.viewport img { width: 100% }
-.viewport.zoomed img { min-width: 980px; width: 148%; max-width: none }
 @media(max-width: 600px) {
   .decorated .icon { width: .65em }
   .btn { min-height: 54px; font-size: 1.14rem; padding: 12px 20px }
   .trust { font-size: .82rem; gap: 6px }
-  .dialog-head { font-size: .89rem; gap: 6px; padding-inline: 10px }
-  .dialog-head .outline { padding: 5px 12px; font-size: .84rem }
 }
