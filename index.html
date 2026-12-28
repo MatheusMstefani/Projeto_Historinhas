@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Sementinhas da Fé | 20 histórias bíblicas para ler, colorir e brincar</title>
+  <meta name="description" content="Kit digital para crianças de 3 a 7 anos. São 63 páginas A4 com histórias bíblicas, desenhos, atividades, cartões de versículos e certificado. R$ 19,90.">
+  <meta name="theme-color" content="#fffbf1">
+  <link rel="icon" href="assets/marca.svg">
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/sections.css">
+  <script defer src="scripts/checkout.js"></script>
+  <script defer src="scripts/catalog.js"></script>
+  <script defer src="scripts/coloring.js"></script>
+  <script defer src="scripts/main.js"></script>
+</head>
+<body id="inicio">
+  <a href="#conteudo" class="skip">Pular para o conteúdo</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M4 7h16l1 14H3L4 7Z M8 10V6a4 4 0 1 1 8 0v4"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2Q8 5 3.5 5C3 15 6 19 12 22c6-3 9-7 8.5-17Q16 5 12 2Z M8 12l3 3 5-6"/></symbol>
+    <symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM16 11h1"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5z M14 2v6h5M8 12h8M8 16h6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5M7 10.5h7M10.5 7v7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+    <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 5 3 11l6 6M3 11h12q6 0 6 5t-6 5"/></symbol>
+    <symbol id="i-eraser" viewBox="0 0 24 24"><path d="m3 14 11-11a2 2 0 0 1 3 0l4 4a2 2 0 0 1 0 3L10 21H7l-4-4a2 2 0 0 1 0-3ZM8 9l7 7M10 21h11"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="m4 15 12-12q2-2 5 1 2 2 0 4L9 20l-7 2zM4 15l5 5M14 5l5 5"/></symbol>
+    <symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M3 4h6a3 3 0 1 1 6 0h5v6a3 3 0 1 0 0 6v5h-6a3 3 0 1 0-6 0H3v-6a3 3 0 1 0 0-6z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21 3 12C-2 5 7 0 12 7c5-7 14-2 9 5Z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3 7 7 .6-5.5 4.9 1.8 7L12 18l-6.3 3.5 1.8-7L2 9.6 9 9Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="15" rx="3"/><path d="m3 7 9 7 9-7"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="currentColor"/><path d="M12 1v2M12 21v2M1 12h2M21 12h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></symbol>
+    <symbol id="i-rays" viewBox="0 0 24 24"><path d="M3 12 18 10M9 2l10 4M11 21l9-6" stroke-width="3.5"/></symbol>
+  </svg>
+
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="#inicio"><img src="assets/marca.svg" width="49" height="45" alt=""><span>Sementinhas da <b>Fé</b></span></a>
+      <nav aria-label="Menu principal" id="menu">
+        <a href="#por-dentro">Por dentro do kit</a>
+        <a href="#historias">Histórias</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="btn small" data-buy href="#oferta"><svg class="icon " aria-hidden="true"><use href="#i-bag"/></svg>Quero o kit</a>
+      <button type="button" class="toggle" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg class="icon " aria-hidden="true"><use href="#i-menu"/></svg><svg class="icon " aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="wrap hero-grid">
+        <div class="intro">
+          <span class="age"><svg class="icon " aria-hidden="true"><use href="#i-sun"/></svg>Para crianças de 3 a 7 anos</span>
+          <h1 id="titulo">Sementinhas<br>da <span>Fé<svg viewBox="0 0 130 25" aria-hidden="true"><path d="M4 16Q51 -1 123 11Q135 17 123 18Q50 11 6 23Q0 24 4 16" fill="#ffbd37"/></svg></span>
+            <svg class="bee" viewBox="0 0 185 82" aria-hidden="true">
+              <path d="M3 59C45 86 115 45 83 35C53 27 74 93 132 39" stroke="#81876f" stroke-width="2.3" stroke-linecap="round" stroke-dasharray="5 7" fill="none"/>
+              <g transform="translate(155 29) rotate(-22)" stroke="#583723" stroke-width="2.4">
+                <path d="M-5 -5Q-27 -24 -9 -24Q-3 -23 0 -6Q3 -27 12 -21Q21 -12 3 -5" fill="#dcf5f3"/>
+                <ellipse rx="17" ry="12" fill="#ffc648"/>
+                <path d="M-9 -10Q-14 0 -9 10M0 -11Q-4 0 0 11" fill="none" stroke-width="5"/>
+                <path d="M11 -9l2-6M14 -7l6-4M-17 0l-5 1" stroke-linecap="round"/>
+                <circle cx="10" cy="0" r="1.2"/><path d="M11 5q3 2 5-1" fill="none" stroke-width="1.6"/>
+              </g>
+            </svg>
+          </h1>
+          <p class="lead"><strong>20 historinhas bíblicas</strong> para ler, colorir e brincar em família ou na escolinha da igreja.</p>
+          <ul class="features">
+            <li><svg class="icon " aria-hidden="true"><use href="#i-file"/></svg>Kit digital em PDF</li>
+            <li><svg class="icon " aria-hidden="true"><use href="#i-printer"/></svg>Impressão em A4</li>
+          </ul>
+        </div>
+        <div class="actions">
+          <div class="cta-row">
+            <a class="btn" href="#oferta" data-buy>Quero o kit por R$ 19,90 <svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a href="#por-dentro" class="peek"><svg class="icon " aria-hidden="true"><use href="#i-book"/></svg>Ver por dentro</a>
+          </div>
+          <p class="trust"><svg class="icon " aria-hidden="true"><use href="#i-shield"/></svg>Pagamento único <span>•</span> 7 dias de garantia</p>
+        </div>
+        <figure class="hero-art">
+          <div class="product">
+            <img src="assets/kit.webp" alt="Ilustração colorida da arca de Noé na capa de um livro, com folhas e lápis de cor." width="1318" height="1193" fetchpriority="high">
+            <div class="seal"><strong>63</strong> páginas</div>
+          </div>
+          <figcaption>Imagem ilustrativa. <a href="#por-dentro">Veja as folhas reais</a></figcaption>
+        </figure>
+      </div>
+      <svg class="wave" viewBox="0 0 1440 52" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 19Q120 47 270 27T580 25T900 27T1200 23T1440 24V52H0Z"/>
+    </svg>
+    </section>
+
+    <section class="scenes wrap" aria-labelledby="valores">
+      <h2 id="valores" class="decorated"><svg class="icon " aria-hidden="true"><use href="#i-rays"/></svg>Uma história, um valor, uma brincadeira<svg class="icon flip" aria-hidden="true"><use href="#i-rays"/></svg></h2>
+      <div class="scene-grid">
+        <article class="scene">
+          <div class="art scene-1" aria-hidden="true"></div>
+          <h3>Noé <span>Confiança</span></h3>
+          <p>Confiar em Deus antes mesmo de a chuva chegar.</p>
+        </article>
+        <article class="scene">
+          <div class="art scene-2" aria-hidden="true"></div>
+          <h3>Davi <span>Fé</span></h3>
+          <p>Enfrentar um gigante com fé, mesmo sendo pequeno.</p>
+        </article>
+        <article class="scene">
+          <div class="art scene-3" aria-hidden="true"></div>
+          <h3>Jonas <span>Arrependimento</span></h3>
+          <p>Reconhecer um erro e escolher um novo caminho.</p>
+        </article>
+        <article class="scene">
+          <div class="art scene-4" aria-hidden="true"></div>
+          <h3>Daniel <span>Oração</span></h3>
+          <p>Falar com Deus até nos momentos de medo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="por-dentro" class="band gallery" aria-labelledby="galeria">
+      <div class="wrap gallery-grid">
+        <div>
+          <span class="kicker"><svg class="icon " aria-hidden="true"><use href="#i-book"/></svg>Páginas reais do PDF</span>
+          <h2 id="galeria">Por dentro do kit</h2>
+          <p>Veja como são as folhas que você vai imprimir. A capa e as atividades vêm em preto e branco.</p>
+          <div class="tabs" role="tablist" aria-label="Amostras do PDF">
+            <button id="tab-capa" role="tab" aria-controls="folha-capa" aria-selected="false" tabindex="-1">Capa</button>
+            <button id="tab-leitura" role="tab" aria-controls="folha-leitura" aria-selected="true" tabindex="0">Leitura</button>
+            <button id="tab-colorir" role="tab" aria-controls="folha-colorir" aria-selected="false" tabindex="-1">Colorir</button>
+            <button id="tab-brincar" role="tab" aria-controls="folha-brincar" aria-selected="false" tabindex="-1">Brincar</button>
+            <button id="tab-cartao" role="tab" aria-controls="folha-cartao" aria-selected="false" tabindex="-1">Cartão</button>
+            <button id="tab-certificado" role="tab" aria-controls="folha-certificado" aria-selected="false" tabindex="-1">Certificado</button>
+          </div>
+          <p class="explanation" aria-live="polite" id="legenda">Leia a história de Noé, conversem sobre as três perguntas e façam juntos a oração.</p>
+        </div>
+        <div class="stage">
+          <div class="sheet" id="folha-capa" role="tabpanel" aria-labelledby="tab-capa" data-text="A primeira folha tem espaço para o nome da criança e uma arca para colorir." hidden>
+            <button class="paper" aria-label="Ampliar capa, página 1" aria-haspopup="dialog">
+              <img src="assets/previews/capa.png" loading="lazy" width="1075" height="1520" alt="Capa de Sementinhas da Fé com arco-íris, arca e linha para o nome.">
+              <span><svg class="icon " aria-hidden="true"><use href="#i-zoom"/></svg>Ampliar</span>
+            </button>
+            <small>Página 1 de 63</small>
+          </div>
+          <div class="sheet" id="folha-leitura" role="tabpanel" aria-labelledby="tab-leitura" data-text="Leia a história de Noé, conversem sobre as três perguntas e façam juntos a oração.">
+            <button class="paper" aria-label="Ampliar leitura, página 9" aria-haspopup="dialog">
+              <img src="assets/previews/leitura.png" loading="lazy" width="1075" height="1520" alt="A arca de Noé, Gênesis 6 a 9. Texto, três perguntas sobre a arca e oração.">
+              <span><svg class="icon " aria-hidden="true"><use href="#i-zoom"/></svg>Ampliar</span>
+            </button>
+            <small>Página 9 de 63</small>
+          </div>
+          <div class="sheet" id="folha-colorir" role="tabpanel" aria-labelledby="tab-colorir" data-text="A girafa e o elefante já estão a bordo. Que cores a criança vai escolher para o arco-íris?" hidden>
+            <button class="paper" aria-label="Ampliar colorir, página 10" aria-haspopup="dialog">
+              <img src="assets/previews/colorir.png" loading="lazy" width="1075" height="1520" alt="Desenho da arca com girafa, elefante, pomba, peixes e arco-íris.">
+              <span><svg class="icon " aria-hidden="true"><use href="#i-zoom"/></svg>Ampliar</span>
+            </button>
+            <small>Página 10 de 63</small>
+          </div>
+          <div class="sheet" id="folha-brincar" role="tabpanel" aria-labelledby="tab-brincar" data-text="Na atividade de Noé, a criança liga cada animal ao seu par para entrar na arca." hidden>
+            <button class="paper" aria-label="Ampliar brincar, página 11" aria-haspopup="dialog">
+              <img src="assets/previews/brincar.png" loading="lazy" width="1075" height="1520" alt="Atividade de ligar pares de animais e cartão recortável no rodapé.">
+              <span><svg class="icon " aria-hidden="true"><use href="#i-zoom"/></svg>Ampliar</span>
+            </button>
+            <small>Página 11 de 63</small>
+          </div>
+          <div class="sheet" id="folha-cartao" role="tabpanel" aria-labelledby="tab-cartao" data-text="O cartão fica no fim da folha de brincar. Ajude a criança a recortar e guardar o versículo adaptado." hidden>
+            <button class="paper" aria-label="Ampliar cartão, página 11" aria-haspopup="dialog">
+              <img src="assets/previews/cartao.png" loading="lazy" width="1320" height="620" alt="Cartão com a frase “Coloquei o meu arco nas nuvens.” Adaptada de Gênesis 9:13.">
+              <span><svg class="icon " aria-hidden="true"><use href="#i-zoom"/></svg>Ampliar</span>
+            </button>
+            <small>Detalhe da página 11 de 63</small>
+          </div>
+          <div class="sheet" id="folha-certificado" role="tabpanel" aria-labelledby="tab-certificado" data-text="Depois da última história, preencham a data e assinem juntos o certificado de Pequeno leitor da Bíblia." hidden>
+            <button class="paper" aria-label="Ampliar certificado, página 63" aria-haspopup="dialog">
+              <img src="assets/previews/certificado.png" loading="lazy" width="1075" height="1520" alt="Certificado Pequeno leitor da Bíblia com espaço para o nome, a data e a assinatura.">
+              <span><svg class="icon " aria-hidden="true"><use href="#i-zoom"/></svg>Ampliar</span>
+            </button>
+            <small>Página 63 de 63</small>
+          </div>
+          <button class="round prev" aria-label="Amostra anterior"><svg class="icon flip" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <button class="round next" aria-label="Próxima amostra"><svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="colorir" class="wrap band paint" aria-labelledby="pintar">
+      <div class="controls">
+        <span class="kicker"><svg class="icon " aria-hidden="true"><use href="#i-pen"/></svg>Experimente uma atividade</span>
+        <h2 id="pintar">Vamos colorir a arca?</h2>
+        <p id="ajuda">Escolha uma cor e toque no desenho. No teclado, use Tab para escolher uma parte e Enter para pintar.</p>
+        <div class="palette" id="cores" role="group" aria-label="Cores"></div>
+        <p class="selected">Cor escolhida <strong id="cor"></strong></p>
+        <div class="tools">
+          <button id="desfazer" disabled><svg class="icon " aria-hidden="true"><use href="#i-undo"/></svg>Desfazer</button>
+          <button id="limpar" disabled><svg class="icon " aria-hidden="true"><use href="#i-eraser"/></svg>Limpar</button>
+        </div>
+        <p class="sr" id="estado" role="status"></p>
+      </div>
+      <figure>
+        <svg id="tela" viewBox="0 0 400 305" role="group" aria-label="A arca de Noé para colorir" aria-describedby="ajuda">
+          <rect data-part="Céu" x="3" y="3" width="394" height="299" rx="18"/>
+          <path class="line" d="M334 16v9m0 58v9m-38-38h9m58 0h9m-65-27 7 7m40 40 7 7m-54 0 7-7m40-40 7-7"/>
+          <circle data-part="Sol" cx="334" cy="54" r="21"/>
+          <path class="line" d="M327 49v2m14-2v2m-14 7q7 9 14 0"/>
+          <path data-part="Faixa externa do arco-íris" d="M36 186a153 153 0 0 1 306 0h-20a133 133 0 0 0-266 0Z"/>
+          <path data-part="Faixa central do arco-íris" d="M56 186a133 133 0 0 1 266 0h-20a113 113 0 0 0-226 0Z"/>
+          <path data-part="Faixa interna do arco-íris" d="M76 186a113 113 0 0 1 226 0h-20a93 93 0 0 0-186 0Z"/>
+          <path data-part="Nuvem da esquerda" d="M28 204c-30-2-25-36 1-34 1-30 46-32 52-3 23-16 49 30 12 37Z"/>
+          <path data-part="Nuvem da direita" d="M297 200c-28-3-18-41 7-34 3-32 51-35 54 1 35-7 37 36 4 33Z"/>
+          <rect data-part="Casinha" x="116" y="162" width="168" height="68"/>
+          <path data-part="Telhado" d="M98 165 200 100l102 65Z"/>
+          <path data-part="Porta" d="M178 228v-28a22 22 0 0 1 44 0v28Z"/>
+          <circle data-part="Janela esquerda" cx="147" cy="195" r="15"/>
+          <circle data-part="Janela direita" cx="253" cy="195" r="15"/>
+          <path data-part="Casco da arca" d="M40 223h320l-53 61H93Z"/>
+          <path data-part="Borda da arca" d="M40 223h320l-14 17H54Z"/>
+          <path data-part="Mar" d="M3 258q22-18 44 0t44 0 44 0 44 0 44 0 44 0 44 0 44 0 42 0v26q0 18-18 18H21Q3 302 3 284Z"/>
+        </svg>
+        <figcaption>Amostra interativa inspirada na página 10.</figcaption>
+      </figure>
+    </section>
+
+    <section class="catalog band" id="historias" aria-labelledby="lista">
+      <div class="wrap">
+        <h2 class="decorated" id="lista"><svg class="icon " aria-hidden="true"><use href="#i-rays"/></svg>As 20 historinhas<svg class="icon flip" aria-hidden="true"><use href="#i-rays"/></svg></h2>
+        <p class="sub">Abra uma história para ver a referência bíblica e a brincadeira do dia.</p>
+        <div class="filters">
+          <div role="group" aria-label="Filtrar histórias por bloco">
+            <button aria-pressed="true" data-block="">Todas</button>
+            <button aria-pressed="false" data-block="Antigo Testamento">Antigo Testamento</button>
+            <button aria-pressed="false" data-block="Vida de Jesus">Vida de Jesus</button>
+          </div>
+          <label class="search"><svg class="icon " aria-hidden="true"><use href="#i-search"/></svg><input id="busca" type="search" aria-label="Buscar por história, valor ou referência" placeholder="Buscar história ou valor"></label>
+        </div>
+        <p id="resultado" role="status">Carregando histórias…</p>
+        <ol id="catalogo"></ol>
+        <button id="reset" class="outline" hidden>Limpar filtros</button>
+        <template id="historia">
+          <li>
+            <details>
+              <summary><span class="number"></span><span class="title"></span><span class="value"></span></summary>
+              <div class="info">
+                <strong></strong>
+                <p class="phase"></p>
+                <p><b>Hora de brincar</b> · <span></span></p>
+              </div>
+            </details>
+          </li>
+        </template>
+      </div>
+    </section>
+
+    <section class="wrap band contents" id="kit" aria-labelledby="vem">
+      <div>
+        <span class="kicker"><svg class="icon " aria-hidden="true"><use href="#i-file"/></svg>63 páginas em A4</span>
+        <h2 id="vem">O que vem no kit</h2>
+        <p>Para o culto em família, a escolinha bíblica ou uma tarde tranquila longe das telas.</p>
+        <a class="peek" href="#por-dentro"><svg class="icon " aria-hidden="true"><use href="#i-book"/></svg>Ver as folhas do PDF</a>
+      </div>
+      <ul>
+        <li><svg class="icon " aria-hidden="true"><use href="#i-book"/></svg><div><h3>20 historinhas</h3><p>Uma referência bíblica, um valor, três perguntas e uma oração em cada história.</p></div></li>
+        <li><svg class="icon " aria-hidden="true"><use href="#i-pen"/></svg><div><h3>20 desenhos</h3><p>Uma cena de cada história para pintar com lápis de cor ou giz de cera.</p></div></li>
+        <li><svg class="icon " aria-hidden="true"><use href="#i-puzzle"/></svg><div><h3>20 atividades</h3><p>Na Hora de brincar, a criança liga pares, conta objetos e percorre caminhos.</p></div></li>
+        <li><svg class="icon " aria-hidden="true"><use href="#i-heart"/></svg><div><h3>20 cartões</h3><p>Versículos adaptados para crianças, prontos para recortar com a ajuda de um adulto.</p></div></li>
+        <li><svg class="icon " aria-hidden="true"><use href="#i-star"/></svg><div><h3>1 certificado</h3><p>Um espaço para comemorar a conquista do Pequeno leitor da Bíblia.</p></div></li>
+      </ul>
+    </section>
+
+    <section class="how band" id="como-funciona" aria-labelledby="passos">
+      <div class="wrap">
+        <h2 id="passos" class="decorated"><svg class="icon " aria-hidden="true"><use href="#i-rays"/></svg>Como funciona<svg class="icon flip" aria-hidden="true"><use href="#i-rays"/></svg></h2>
+        <ol>
+          <li><span><svg class="icon " aria-hidden="true"><use href="#i-bag"/></svg><b>1</b></span><h3>Compre o kit</h3><p>O botão de compra leva à página de pagamento. Informe um e-mail que você use.</p></li>
+          <li><span><svg class="icon " aria-hidden="true"><use href="#i-mail"/></svg><b>2</b></span><h3>Baixe o PDF</h3><p>Após a confirmação do pagamento, você recebe o link de download por e-mail.</p></li>
+          <li><span><svg class="icon " aria-hidden="true"><use href="#i-printer"/></svg><b>3</b></span><h3>Imprima e brinque</h3><p>Escolha uma história e imprima só as três folhas dela em A4. Separem os lápis e leiam juntos.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="oferta" class="band offer" aria-labelledby="preco">
+      <div class="wrap deal">
+        <figure>
+          <img loading="lazy" src="assets/kit.webp" alt="Ilustração do kit Sementinhas da Fé" width="1318" height="1193">
+          <figcaption>Imagem ilustrativa. Produto digital para imprimir.</figcaption>
+        </figure>
+        <div class="price-box">
+          <span class="kicker"><svg class="icon " aria-hidden="true"><use href="#i-sun"/></svg>Kit digital completo</span>
+          <h2 id="preco">Sementinhas da Fé</h2>
+          <p>20 histórias com desenhos, brincadeiras, cartões de versículos e um certificado.</p>
+          <strong class="price">R$ 19,90</strong>
+          <p>Pagamento único, sem mensalidade.</p>
+          <a href="#aviso" class="btn" data-buy><svg class="icon " aria-hidden="true"><use href="#i-bag"/></svg>Comprar meu kit <svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <p class="trust"><svg class="icon " aria-hidden="true"><use href="#i-shield"/></svg>7 dias para pedir o dinheiro de volta</p>
+          <p id="aviso" hidden>Modo de prévia. A compra estará disponível quando o link de pagamento for configurado.</p>
+          <noscript>Ative o JavaScript para acessar a compra e as atividades.</noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap band faq" id="duvidas" aria-labelledby="perguntas">
+      <h2 id="perguntas">Perguntas frequentes</h2>
+      <details><summary>Para qual idade é o kit?</summary><p>Para crianças de 3 a 7 anos, com um adulto acompanhando a leitura. Faça os recortes ou ajude a criança a recortar.</p></details>
+      <details><summary>Vou receber um livro pelos Correios?</summary><p>O kit é digital. Após a confirmação do pagamento, você recebe por e-mail um link para baixar o PDF de 63 páginas. A arte colorida foi criada para a vitrine. O PDF vem em preto e branco, sem materiais físicos. <a href="#por-dentro">Veja a capa e as páginas reais.</a></p></details>
+      <details><summary>Posso usar na escolinha da igreja?</summary><p>Sim. Você pode imprimir para as crianças da sua turma. A revenda e o compartilhamento do arquivo digital não são permitidos.</p></details>
+      <details><summary>Preciso de impressora colorida?</summary><p>Uma impressora em preto e branco e folhas A4 são suficientes. Você pode imprimir em casa ou na igreja, uma história por vez.</p></details>
+      <details><summary>Os versículos são iguais aos da Bíblia?</summary><p>Os cartões trazem adaptações para crianças e a referência da passagem. Para ler o texto completo, consulte a sua Bíblia.</p></details>
+      <details><summary>É uma assinatura?</summary><p>Você paga R$ 19,90 uma única vez, sem mensalidade.</p></details>
+      <details><summary>Como funciona a garantia?</summary><p>Se o kit não funcionar para a sua família ou turma, você pode pedir o reembolso em até 7 dias após a compra.</p></details>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="#inicio"><img src="assets/marca.svg" width="49" height="45" alt=""><span>Sementinhas da <b>Fé</b></span></a>
+      <p>Historinhas bíblicas para pequenos corações.</p>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+  <aside class="bar" aria-label="Comprar o PDF" hidden>
+    <div><strong>R$ 19,90</strong><small>Pagamento único</small></div>
+    <a class="btn small" href="#oferta" data-buy>Quero o kit <svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </aside>
+
+  <dialog id="amostra" aria-label="Página ampliada">
+    <div class="dialog-head">
+      <strong></strong>
+      <button class="outline" id="zoom" aria-pressed="false">Ampliar mais</button>
+      <button class="round" data-close aria-label="Fechar amostra"><svg class="icon " aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="viewport" tabindex="0" role="region" aria-label="Folha do PDF"><img alt=""></div>
+  </dialog>
+  <dialog id="previa" aria-labelledby="aviso-titulo">
+    <h2 id="aviso-titulo">Vitrine em prévia</h2>
+    <p>A compra ainda não está disponível. Para ativar os botões, configure <code>CHECKOUT_URL</code> em <code>scripts/checkout.js</code>.</p>
+    <button class="btn small" data-close>Voltar à vitrine</button>
+  </dialog>
+</body>
+</html>
